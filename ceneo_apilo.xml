@@ -2736,7 +2736,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A1708/I7/16/256/SERWIS" url="" price="0" basket="1" stock="0">
+  <o id="A1708/I7/16/256/SERWIS" url="" price="0" basket="1" stock="1">
     <name>A1708/I7/16/256/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
@@ -9678,7 +9678,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2442/M1PRO/16/512/SERWIS" url="" price="0" basket="1" stock="5">
+  <o id="A2442/M1PRO/16/512/SERWIS" url="" price="0" basket="1" stock="4">
     <name>A2442/M1PRO/16/512/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
@@ -10338,7 +10338,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2485/M1MAX/64/2048/SG/US/B+" url="" price="0" basket="1" stock="0">
+  <o id="A2485/M1MAX/64/2048/SG/US/B+" url="" price="0" basket="1" stock="1">
     <name>A2485/M1MAX/64/2048/SG/US/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -10638,7 +10638,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2485/M1PRO/32/512/SERWIS" url="" price="0" basket="1" stock="7">
+  <o id="A2485/M1PRO/32/512/SERWIS" url="" price="0" basket="1" stock="8">
     <name>A2485/M1PRO/32/512/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
