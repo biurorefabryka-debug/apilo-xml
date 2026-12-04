@@ -10404,7 +10404,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2485/M1PRO/16/512/SG/UK/B+" url="" price="3500" basket="1" stock="1">
+  <o id="A2485/M1PRO/16/512/SG/UK/B+" url="" price="3500" basket="1" stock="0">
     <name>A2485/M1PRO/16/512/SG/UK/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -10632,13 +10632,13 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2485/M1PRO/32/512/B" url="" price="4400" basket="1" stock="0">
+  <o id="A2485/M1PRO/32/512/B" url="" price="4400" basket="1" stock="1">
     <name>A2485/M1PRO/32/512/B</name>
     <desc></desc>
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2485/M1PRO/32/512/SERWIS" url="" price="0" basket="1" stock="8">
+  <o id="A2485/M1PRO/32/512/SERWIS" url="" price="0" basket="1" stock="7">
     <name>A2485/M1PRO/32/512/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
