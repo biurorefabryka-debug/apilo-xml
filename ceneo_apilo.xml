@@ -2184,7 +2184,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A1708/I5/8/256/S/UK/B" url="" price="980" basket="1" stock="1">
+  <o id="A1708/I5/8/256/S/UK/B" url="" price="980" basket="1" stock="0">
     <name>A1708/I5/8/256/S/UK/B</name>
     <desc></desc>
     <imgs></imgs>
@@ -4572,7 +4572,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A1990/I7/16/512/S/UK/B" url="" price="1400" basket="1" stock="1">
+  <o id="A1990/I7/16/512/S/UK/B" url="" price="1400" basket="1" stock="0">
     <name>A1990/I7/16/512/S/UK/B</name>
     <desc></desc>
     <imgs></imgs>
@@ -5508,7 +5508,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2141/I7/16/512/SG/US/B+" url="" price="1650" basket="1" stock="1">
+  <o id="A2141/I7/16/512/SG/US/B+" url="" price="1650" basket="1" stock="0">
     <name>A2141/I7/16/512/SG/US/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -9612,7 +9612,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2442/M1PRO/16/512/SG/US/B+" url="" price="3300" basket="1" stock="0">
+  <o id="A2442/M1PRO/16/512/SG/US/B+" url="" price="3300" basket="1" stock="1">
     <name>A2442/M1PRO/16/512/SG/US/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -9858,7 +9858,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2442/M1PRO/32/512/SG/UK/B" url="" price="3500" basket="1" stock="2">
+  <o id="A2442/M1PRO/32/512/SG/UK/B" url="" price="3500" basket="1" stock="0">
     <name>A2442/M1PRO/32/512/SG/UK/B</name>
     <desc></desc>
     <imgs></imgs>
@@ -10470,7 +10470,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2485/M1PRO/16/512/SERWIS" url="" price="0" basket="1" stock="1">
+  <o id="A2485/M1PRO/16/512/SERWIS" url="" price="0" basket="1" stock="2">
     <name>A2485/M1PRO/16/512/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
@@ -34488,13 +34488,13 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="LAT5520/I5/BE/B" url="" price="1300" basket="1" stock="16">
+  <o id="LAT5520/I5/BE/B" url="" price="1300" basket="1" stock="15">
     <name>LAT5520/I5/BE/B</name>
     <desc></desc>
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="LAT5520/I5/BE/SERWIS" url="" price="0" basket="1" stock="12">
+  <o id="LAT5520/I5/BE/SERWIS" url="" price="0" basket="1" stock="13">
     <name>LAT5520/I5/BE/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
