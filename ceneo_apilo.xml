@@ -4158,7 +4158,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A1989/I7/16/256/SG/US/B" url="" price="1300" basket="1" stock="1">
+  <o id="A1989/I7/16/256/SG/US/B" url="" price="1300" basket="1" stock="0">
     <name>A1989/I7/16/256/SG/US/B</name>
     <desc></desc>
     <imgs></imgs>
@@ -5556,7 +5556,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2141/I7/16/512/SERWIS" url="" price="0" basket="1" stock="9">
+  <o id="A2141/I7/16/512/SERWIS" url="" price="0" basket="1" stock="11">
     <name>A2141/I7/16/512/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
@@ -6408,7 +6408,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2141/I9/64/1024/SG/US/B+" url="" price="0" basket="1" stock="0">
+  <o id="A2141/I9/64/1024/SG/US/B+" url="" price="0" basket="1" stock="1">
     <name>A2141/I9/64/1024/SG/US/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -6474,7 +6474,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2141/I9/64/1024/SERWIS" url="" price="0" basket="1" stock="2">
+  <o id="A2141/I9/64/1024/SERWIS" url="" price="0" basket="1" stock="1">
     <name>A2141/I9/64/1024/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
@@ -10482,13 +10482,13 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2485/M1PRO/16/512/SG/UK/B" url="" price="2900" basket="1" stock="2">
+  <o id="A2485/M1PRO/16/512/SG/UK/B" url="" price="2900" basket="1" stock="1">
     <name>A2485/M1PRO/16/512/SG/UK/B</name>
     <desc></desc>
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2485/M1PRO/16/512/SG/US/B" url="" price="2900" basket="1" stock="5">
+  <o id="A2485/M1PRO/16/512/SG/US/B" url="" price="2900" basket="1" stock="2">
     <name>A2485/M1PRO/16/512/SG/US/B</name>
     <desc></desc>
     <imgs></imgs>
@@ -10608,7 +10608,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2485/M1PRO/32/512/SG/UK/B+" url="" price="4600" basket="1" stock="4">
+  <o id="A2485/M1PRO/32/512/SG/UK/B+" url="" price="4600" basket="1" stock="3">
     <name>A2485/M1PRO/32/512/SG/UK/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -34566,7 +34566,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="LAT5520/I7/US/SERWIS" url="" price="0" basket="1" stock="5">
+  <o id="LAT5520/I7/US/SERWIS" url="" price="0" basket="1" stock="4">
     <name>LAT5520/I7/US/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
