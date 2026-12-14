@@ -7974,7 +7974,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2251/I7/16/512/SG/UK/B+" url="" price="1650" basket="1" stock="0">
+  <o id="A2251/I7/16/512/SG/UK/B+" url="" price="1650" basket="1" stock="1">
     <name>A2251/I7/16/512/SG/UK/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -34548,13 +34548,13 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="LAT5520/I7/US/A-" url="" price="1600" basket="1" stock="0">
+  <o id="LAT5520/I7/US/A-" url="" price="1600" basket="1" stock="1">
     <name>LAT5520/I7/US/A-</name>
     <desc></desc>
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="LAT5520/I7/US/B+" url="" price="1500" basket="1" stock="0">
+  <o id="LAT5520/I7/US/B+" url="" price="1500" basket="1" stock="1">
     <name>LAT5520/I7/US/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -34620,13 +34620,13 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="LAT5530/I7/US/A-" url="" price="2120" basket="1" stock="0">
+  <o id="LAT5530/I7/US/A-" url="" price="2120" basket="1" stock="9">
     <name>LAT5530/I7/US/A-</name>
     <desc></desc>
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="LAT5530/I7/US/B+" url="" price="1950" basket="1" stock="0">
+  <o id="LAT5530/I7/US/B+" url="" price="1950" basket="1" stock="11">
     <name>LAT5530/I7/US/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -34818,13 +34818,13 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="PREC5550/I7/US/A-" url="" price="2650" basket="1" stock="4">
+  <o id="PREC5550/I7/US/A-" url="" price="2650" basket="1" stock="5">
     <name>PREC5550/I7/US/A-</name>
     <desc></desc>
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="PREC5550/I7/US/B+" url="" price="2500" basket="1" stock="2">
+  <o id="PREC5550/I7/US/B+" url="" price="2500" basket="1" stock="1">
     <name>PREC5550/I7/US/B+</name>
     <desc></desc>
     <imgs></imgs>
