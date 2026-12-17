@@ -4278,7 +4278,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A1989/I7/16/512/SERWIS" url="" price="0" basket="1" stock="7">
+  <o id="A1989/I7/16/512/SERWIS" url="" price="0" basket="1" stock="8">
     <name>A1989/I7/16/512/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
@@ -7722,7 +7722,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2251/I5/16/512/SG/US/B+" url="" price="1600" basket="1" stock="1">
+  <o id="A2251/I5/16/512/SG/US/B+" url="" price="1600" basket="1" stock="0">
     <name>A2251/I5/16/512/SG/US/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -7788,7 +7788,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2251/I5/16/512/SERWIS" url="" price="0" basket="1" stock="19">
+  <o id="A2251/I5/16/512/SERWIS" url="" price="0" basket="1" stock="20">
     <name>A2251/I5/16/512/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
