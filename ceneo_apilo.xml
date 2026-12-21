@@ -2214,7 +2214,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A1708/I5/8/256/SERWIS" url="" price="0" basket="1" stock="1">
+  <o id="A1708/I5/8/256/SERWIS" url="" price="0" basket="1" stock="2">
     <name>A1708/I5/8/256/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
@@ -4212,7 +4212,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A1989/I7/16/512/SG/UK/B+" url="" price="1480" basket="1" stock="1">
+  <o id="A1989/I7/16/512/SG/UK/B+" url="" price="1480" basket="1" stock="2">
     <name>A1989/I7/16/512/SG/UK/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -9648,7 +9648,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2442/M1PRO/16/512/SG/UK/B+" url="" price="3300" basket="1" stock="0">
+  <o id="A2442/M1PRO/16/512/SG/UK/B+" url="" price="3300" basket="1" stock="1">
     <name>A2442/M1PRO/16/512/SG/UK/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -10488,7 +10488,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2485/M1PRO/16/512/SG/US/A-" url="" price="3800" basket="1" stock="0">
+  <o id="A2485/M1PRO/16/512/SG/US/A-" url="" price="3800" basket="1" stock="1">
     <name>A2485/M1PRO/16/512/SG/US/A-</name>
     <desc></desc>
     <imgs></imgs>
@@ -10662,7 +10662,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2485/M1PRO/32/512/SG/UK/B+" url="" price="4600" basket="1" stock="3">
+  <o id="A2485/M1PRO/32/512/SG/UK/B+" url="" price="4600" basket="1" stock="2">
     <name>A2485/M1PRO/32/512/SG/UK/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -34614,7 +34614,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="LAT5520/I5/US/B" url="" price="1300" basket="1" stock="3">
+  <o id="LAT5520/I5/US/B" url="" price="1300" basket="1" stock="2">
     <name>LAT5520/I5/US/B</name>
     <desc></desc>
     <imgs></imgs>
@@ -34758,7 +34758,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="LAT5530/I7/US/B" url="" price="1800" basket="1" stock="5">
+  <o id="LAT5530/I7/US/B" url="" price="1800" basket="1" stock="4">
     <name>LAT5530/I7/US/B</name>
     <desc></desc>
     <imgs></imgs>
