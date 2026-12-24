@@ -4170,7 +4170,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A1989/I7/16/256/SG/UK/B" url="" price="1300" basket="1" stock="1">
+  <o id="A1989/I7/16/256/SG/UK/B" url="" price="1300" basket="1" stock="0">
     <name>A1989/I7/16/256/SG/UK/B</name>
     <desc></desc>
     <imgs></imgs>
@@ -4272,7 +4272,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A1989/I7/16/512/SG/UK/B" url="" price="1300" basket="1" stock="1">
+  <o id="A1989/I7/16/512/SG/UK/B" url="" price="1300" basket="1" stock="0">
     <name>A1989/I7/16/512/SG/UK/B</name>
     <desc></desc>
     <imgs></imgs>
@@ -7818,7 +7818,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2251/I5/16/512/SG/UK/B" url="" price="1500" basket="1" stock="2">
+  <o id="A2251/I5/16/512/SG/UK/B" url="" price="1500" basket="1" stock="1">
     <name>A2251/I5/16/512/SG/UK/B</name>
     <desc></desc>
     <imgs></imgs>
@@ -9648,7 +9648,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2442/M1PRO/16/512/SG/UK/B+" url="" price="3300" basket="1" stock="1">
+  <o id="A2442/M1PRO/16/512/SG/UK/B+" url="" price="3300" basket="1" stock="0">
     <name>A2442/M1PRO/16/512/SG/UK/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -34458,7 +34458,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="LAT5540/I5/US/A-" url="" price="2190" basket="1" stock="5">
+  <o id="LAT5540/I5/US/A-" url="" price="2190" basket="1" stock="3">
     <name>LAT5540/I5/US/A-</name>
     <desc></desc>
     <imgs></imgs>
