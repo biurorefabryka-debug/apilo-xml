@@ -2112,7 +2112,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A1708/I5/8/128/SERWIS" url="" price="0" basket="1" stock="3">
+  <o id="A1708/I5/8/128/SERWIS" url="" price="0" basket="1" stock="4">
     <name>A1708/I5/8/128/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
@@ -2754,7 +2754,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A1708/I7/16/256/SERWIS" url="" price="0" basket="1" stock="1">
+  <o id="A1708/I7/16/256/SERWIS" url="" price="0" basket="1" stock="2">
     <name>A1708/I7/16/256/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
@@ -3618,7 +3618,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A1989/I5/8/256/SERWIS" url="" price="0" basket="1" stock="0">
+  <o id="A1989/I5/8/256/SERWIS" url="" price="0" basket="1" stock="1">
     <name>A1989/I5/8/256/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
@@ -6696,7 +6696,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2159/I5/8/128/SERWIS" url="" price="0" basket="1" stock="0">
+  <o id="A2159/I5/8/128/SERWIS" url="" price="0" basket="1" stock="1">
     <name>A2159/I5/8/128/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
@@ -6798,7 +6798,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2159/I5/16/256/SG/UK/B+" url="" price="0" basket="1" stock="0">
+  <o id="A2159/I5/16/256/SG/UK/B+" url="" price="0" basket="1" stock="1">
     <name>A2159/I5/16/256/SG/UK/B+</name>
     <desc></desc>
     <imgs></imgs>
@@ -6864,7 +6864,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2159/I5/16/256/SERWIS" url="" price="0" basket="1" stock="3">
+  <o id="A2159/I5/16/256/SERWIS" url="" price="0" basket="1" stock="2">
     <name>A2159/I5/16/256/SERWIS</name>
     <desc></desc>
     <imgs></imgs>
@@ -6984,7 +6984,7 @@
     <imgs></imgs>
     <attrs></attrs>
   </o>
-  <o id="A2159/I7/16/256/SG/UK/B+" url="" price="1500" basket="1" stock="1">
+  <o id="A2159/I7/16/256/SG/UK/B+" url="" price="1500" basket="1" stock="0">
     <name>A2159/I7/16/256/SG/UK/B+</name>
     <desc></desc>
     <imgs></imgs>
